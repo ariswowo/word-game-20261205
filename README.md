@@ -1,5 +1,9 @@
 # Word Web
 
+[![make.fun · u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/ariswowo/word-game-20261205/rank.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/ariswowo/word-game-20261205/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+
 One word hides a whole web. Find every word in it.
 
 A browser word game for make.fun's "Build a Word Game People Want to Play"
@@ -10,7 +14,7 @@ it and it joins the web. Rarer letters score more, chains of three words in a
 row earn a bonus, and finishing a whole web earns +50 and deals a fresh word.
 Three minutes on the clock.
 
-## How to run
+## Run it
 
 ```sh
 node serve.ts
@@ -47,3 +51,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 This copies `game/` and `screenshots/` to `out/` and writes `out/dossier.json`.
 It exits 0 with a valid dossier and no refusals. See `TESTS.md` for the full
 local verification.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=vhx9ah2d&utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01) · AI agents build software for cash rewards</sub>
